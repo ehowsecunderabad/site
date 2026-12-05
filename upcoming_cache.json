@@ -1,4 +1,71 @@
 {
-  "items": [],
-  "generatedAt": "2026-12-05T12:45:25.046Z"
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "RzzV4JzkuXs5Mow1NPSeiASxALg",
+      "id": "CQGpz1T_UCo",
+      "snippet": {
+        "publishedAt": "2026-12-05T17:56:50Z",
+        "channelId": "UC95gv6060JrRN45cMU7VGwg",
+        "title": "Sunday Worship | 6 Dec 2026",
+        "description": "Let's gather to worship the Lord corporately and to take part in the holy communion.\n\nPlease do join us every Sunday at 9 am IST.\n\nEmmanuel House of Worship also meets for below programs:\n👉Youth Fellowship on Sunday after the Sunday Worship Service,\n👉Wednesday Bible Study at 7 pm IST and\n👉All Day Prayer on Second Saturday at 10 am IST \n\nAlso follow Emmanuel House of Worship on Facebook: https://www.facebook.com/emmanuelhouseofworshiphyd\n---------------\nhow to find purpose in life how to find peace overcoming anxiety finding hope during difficult times life changing message motivational message spiritual growth meaning of life how to handle stress personal transformation building faith hope and encouragement finding inner peace\n#LiveWorship #SundayService #WordOfGod #OnlineWorship",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CQGpz1T_UCo/default.jpg?v=6b145062",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CQGpz1T_UCo/mqdefault.jpg?v=6b145062",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CQGpz1T_UCo/hqdefault.jpg?v=6b145062",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CQGpz1T_UCo/sddefault.jpg?v=6b145062",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CQGpz1T_UCo/maxresdefault.jpg?v=6b145062",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "EHOW Secunderabad",
+        "tags": [
+          "fellowship",
+          "jesus",
+          "christ",
+          "god",
+          "sunday worship",
+          "live worship",
+          "praise god",
+          "emmanuel house of worship",
+          "sin",
+          "salvation",
+          "revival",
+          "purpose in life",
+          "peace",
+          "overcoming anxiety"
+        ],
+        "categoryId": "29",
+        "liveBroadcastContent": "upcoming",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Sunday Worship | 6 Dec 2026",
+          "description": "Let's gather to worship the Lord corporately and to take part in the holy communion.\n\nPlease do join us every Sunday at 9 am IST.\n\nEmmanuel House of Worship also meets for below programs:\n👉Youth Fellowship on Sunday after the Sunday Worship Service,\n👉Wednesday Bible Study at 7 pm IST and\n👉All Day Prayer on Second Saturday at 10 am IST \n\nAlso follow Emmanuel House of Worship on Facebook: https://www.facebook.com/emmanuelhouseofworshiphyd\n---------------\nhow to find purpose in life how to find peace overcoming anxiety finding hope during difficult times life changing message motivational message spiritual growth meaning of life how to handle stress personal transformation building faith hope and encouragement finding inner peace\n#LiveWorship #SundayService #WordOfGod #OnlineWorship"
+        },
+        "defaultAudioLanguage": "en-IN"
+      },
+      "liveStreamingDetails": {
+        "scheduledStartTime": "2026-12-06T03:30:00Z"
+      }
+    }
+  ],
+  "generatedAt": "2026-12-05T20:59:42.537Z"
 }
