@@ -2,7 +2,7 @@
   "items": [
     {
       "kind": "youtube#video",
-      "etag": "O2ff-o-strLYZkUEnGPw1XAPbEs",
+      "etag": "MkrVJI-5kNTDrfXeFD8PoE7M4nM",
       "id": "CQGpz1T_UCo",
       "snippet": {
         "publishedAt": "2026-12-06T18:30:43Z",
@@ -69,5 +69,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-06T18:47:16.985Z"
+  "generatedAt": "2026-12-07T00:45:27.013Z"
 }
