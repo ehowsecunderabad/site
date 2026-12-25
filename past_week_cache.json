@@ -2,6 +2,77 @@
   "items": [
     {
       "kind": "youtube#video",
+      "etag": "8El3oGkKWKdl4Id0_3GOLlDnamY",
+      "id": "vCR9373lDzI",
+      "snippet": {
+        "publishedAt": "2026-12-24T10:17:22Z",
+        "channelId": "UC95gv6060JrRN45cMU7VGwg",
+        "title": "Christmas Service | 25 Dec 2026",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/default.jpg?v=6b2cf207",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/mqdefault.jpg?v=6b2cf207",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/hqdefault.jpg?v=6b2cf207",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/sddefault.jpg?v=6b2cf207",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "EHOW Secunderabad",
+        "tags": [
+          "ehow secunderabad",
+          "fellowship",
+          "hyderabad",
+          "telangana",
+          "india",
+          "zoom meeting",
+          "video",
+          "conference",
+          "jesus",
+          "christ",
+          "god",
+          "sunday",
+          "worship",
+          "sunday worship",
+          "live worship",
+          "praise god",
+          "live",
+          "emmanuel house of worship",
+          "God",
+          "sin",
+          "salvation",
+          "revival"
+        ],
+        "categoryId": "29",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Christmas Service | 25 Dec 2026",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-IN"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-25T04:31:16Z",
+        "actualEndTime": "2026-12-25T06:46:00Z",
+        "scheduledStartTime": "2026-12-25T04:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
       "etag": "W2RrafXc7U2i5QWK3roshKakvhs",
       "id": "JOFod2h09Qs",
       "snippet": {
@@ -69,5 +140,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T01:46:54.062Z"
+  "generatedAt": "2026-12-25T08:16:48.617Z"
 }
