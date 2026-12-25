@@ -2,31 +2,31 @@
   "items": [
     {
       "kind": "youtube#video",
-      "etag": "8El3oGkKWKdl4Id0_3GOLlDnamY",
+      "etag": "i9_9SScKYNoqkoVNATXpKOqQ-uk",
       "id": "vCR9373lDzI",
       "snippet": {
-        "publishedAt": "2026-12-24T10:17:22Z",
+        "publishedAt": "2026-12-25T19:18:41Z",
         "channelId": "UC95gv6060JrRN45cMU7VGwg",
         "title": "Christmas Service | 25 Dec 2026",
         "description": "",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/default.jpg?v=6b2cf207",
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/mqdefault.jpg?v=6b2cf207",
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/hqdefault.jpg?v=6b2cf207",
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/sddefault.jpg?v=6b2cf207",
+            "url": "https://i.ytimg.com/vi/vCR9373lDzI/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -140,5 +140,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T15:52:04.608Z"
+  "generatedAt": "2026-12-25T20:58:52.561Z"
 }
