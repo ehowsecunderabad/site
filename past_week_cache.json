@@ -2,6 +2,84 @@
   "items": [
     {
       "kind": "youtube#video",
+      "etag": "mx0oskkOY1Ia5z6Rl4qYVUNeAwY",
+      "id": "TwvzLSFTs34",
+      "snippet": {
+        "publishedAt": "2026-12-31T15:25:06Z",
+        "channelId": "UC95gv6060JrRN45cMU7VGwg",
+        "title": "New Year's Eve Service | 31 December 2026",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/default.jpg?v=6b369bdb",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/mqdefault.jpg?v=6b369bdb",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/hqdefault.jpg?v=6b369bdb",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/sddefault.jpg?v=6b369bdb",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/maxresdefault.jpg?v=6b369bdb",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/fhddefault.jpg?v=6b369bdb",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "EHOW Secunderabad",
+        "tags": [
+          "ehow secunderabad",
+          "ehow",
+          "secunderabad",
+          "telangana",
+          "india",
+          "church",
+          "worship",
+          "prayer",
+          "messages",
+          "christian",
+          "sin",
+          "salvation",
+          "god",
+          "holy",
+          "spirit",
+          "jesus",
+          "christ",
+          "eternal",
+          "forgiveness"
+        ],
+        "categoryId": "29",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "New Year's Eve Service | 31 December 2026",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-31T15:32:43Z",
+        "actualEndTime": "2026-12-31T19:02:57Z",
+        "scheduledStartTime": "2026-12-31T15:25:06Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
       "etag": "QVcMXcpAaS368OnMyaYHGKUx7us",
       "id": "FeB2Wz9PZhs",
       "snippet": {
@@ -140,5 +218,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-31T22:23:35.393Z"
+  "generatedAt": "2027-01-01T02:57:40.648Z"
 }
