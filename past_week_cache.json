@@ -2,41 +2,41 @@
   "items": [
     {
       "kind": "youtube#video",
-      "etag": "mx0oskkOY1Ia5z6Rl4qYVUNeAwY",
+      "etag": "qVUZrXdzKVngorDEhWcSJG18NyU",
       "id": "TwvzLSFTs34",
       "snippet": {
-        "publishedAt": "2026-12-31T15:25:06Z",
+        "publishedAt": "2027-01-01T07:39:10Z",
         "channelId": "UC95gv6060JrRN45cMU7VGwg",
         "title": "New Year's Eve Service | 31 December 2026",
         "description": "",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/default.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/mqdefault.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/hqdefault.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/sddefault.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/maxresdefault.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           },
           "fhd": {
-            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/fhddefault.jpg?v=6b369bdb",
+            "url": "https://i.ytimg.com/vi/TwvzLSFTs34/fhddefault.jpg",
             "width": 1920,
             "height": 1080
           }
@@ -145,78 +145,7 @@
         "actualEndTime": "2026-12-27T05:58:56Z",
         "scheduledStartTime": "2026-12-27T03:30:00Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "Q3ov7dlIkutYSAA1DQxC-Iee5y0",
-      "id": "vCR9373lDzI",
-      "snippet": {
-        "publishedAt": "2026-12-25T19:18:41Z",
-        "channelId": "UC95gv6060JrRN45cMU7VGwg",
-        "title": "Christmas Service | 25 Dec 2026",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/vCR9373lDzI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "EHOW Secunderabad",
-        "tags": [
-          "ehow secunderabad",
-          "fellowship",
-          "hyderabad",
-          "telangana",
-          "india",
-          "zoom meeting",
-          "video",
-          "conference",
-          "jesus",
-          "christ",
-          "god",
-          "sunday",
-          "worship",
-          "sunday worship",
-          "live worship",
-          "praise god",
-          "live",
-          "emmanuel house of worship",
-          "God",
-          "sin",
-          "salvation",
-          "revival"
-        ],
-        "categoryId": "29",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Christmas Service | 25 Dec 2026",
-          "description": ""
-        },
-        "defaultAudioLanguage": "en-IN"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-25T04:31:16Z",
-        "actualEndTime": "2026-12-25T06:46:00Z",
-        "scheduledStartTime": "2026-12-25T04:30:00Z"
-      }
     }
   ],
-  "generatedAt": "2027-01-01T02:57:40.648Z"
+  "generatedAt": "2027-01-01T10:37:24.631Z"
 }
